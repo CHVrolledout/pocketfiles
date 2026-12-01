@@ -115,7 +115,8 @@
   .feats.big { margin: 0; gap: 8px; }
   .feats.big .feat { font-size: 15px; padding: 10px 16px; }
 
-  .later { margin-top: 12px !important; font-size: 12px !important; font-weight: 600; color: var(--blue) !important; }
+  .why .card { position: relative; }
+  .card-tag { display: table; margin: 0 0 10px !important; }
   .next { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 40px; }
   .next li { position: relative; padding: 16px 0 16px 30px; border-top: 1px solid var(--line); }
   .next li::before { content: ""; position: absolute; left: 2px; top: 23px; width: 12px; height: 12px; border-radius: 50%;
@@ -275,9 +276,9 @@
         <h2>Four things that make it <em>special</em></h2>
       </div>
       <div class="why">
-        <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg></span><h4>Shrinks photos and videos</h4><p>They take less space and look exactly the same. Originals stay until you say yes.</p><p class="later">Coming in a future release</p></div>
+        <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg></span><span class="soon card-tag">Coming in a future release</span><h4>Shrinks photos and videos</h4><p>They take less space and look exactly the same. Originals stay until you say yes.</p></div>
         <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M12 14V8M9.5 10.5 12 8l2.5 2.5"/></svg></span><h4>Delete mode</h4><p>Go through photos and videos one by one. Swipe up to delete, sideways to keep. It remembers where you stopped.</p></div>
-        <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h4>Cleans up by itself</h4><p>Set a rule once, like "screenshots older than 30 days", and your phone stays tidy.</p><p class="later">Coming in a future release</p></div>
+        <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span class="soon card-tag">Coming in a future release</span><h4>Cleans up by itself</h4><p>Set a rule once, like "screenshots older than 30 days", and your phone stays tidy.</p></div>
         <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9.5 12 2 2 3.5-4"/></svg></span><h4>Stays on your phone</h4><p>No internet, no ads, no account. Deleted files wait 30 days, so nothing is gone by mistake.</p></div>
       </div>
     </section>
