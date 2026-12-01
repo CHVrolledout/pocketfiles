@@ -72,6 +72,7 @@
                          background: radial-gradient(closest-side, rgba(143,184,255,.28), transparent); }
   .app-id { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
   .app-id img { width: 56px; height: 56px; border-radius: 15px; box-shadow: inset 0 0 0 1px rgba(15,27,51,.06), 0 8px 20px rgba(37,99,235,.14); }
+  .app-id .eyebrow { margin: 0; }
   .app-id b { display: block; font-size: 18px; font-weight: 600; letter-spacing: -.01em; line-height: 1.2; }
   .status { display: inline-block; margin-top: 4px; font-size: 11.5px; font-weight: 600; letter-spacing: .02em;
             padding: 3px 9px; border-radius: 999px; color: var(--blue); background: var(--soft-2); }
@@ -165,7 +166,7 @@
   /* Footer */
   .footer { border-top: 1px solid var(--line); max-width: 1040px; margin: 0 auto; text-align: center; padding: 40px var(--pad) 56px; }
   .footer p { margin: 0; }
-  .links { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 22px; font-size: 15px; }
+  .links { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 20px; margin: 16px 0 0; font-size: 15px; }
   .links a { color: var(--muted); text-decoration: none; }
   .links a:hover { color: var(--blue); }
   .socials { display: flex; justify-content: center; gap: 10px; margin: 0 0 20px; }
@@ -231,12 +232,9 @@
   <main id="top">
     <section class="block first">
       <div class="reveal">
-        <div class="app-id">
-          <img src="img/icon.png" width="56" height="56" alt="">
-          <div><b>Pocket Files</b><span class="status">Free on Android</span></div>
-        </div>
+        <div class="app-id"><img src="img/icon.png" width="56" height="56" alt=""><p class="eyebrow">File manager · Free on Android</p></div>
         <a class="live" href="#join"><span class="dot" aria-hidden="true"></span><span><b>In closed testing</b> on Google Play. Anyone can join.</span></a>
-        <h1>Find any file in <em>seconds.</em></h1>
+        <h1>Find any file in <em>seconds</em></h1>
         <p class="lead"><strong>And free up space without fear.</strong> Pocket Files is a simple file manager for Android. Anything you delete can be brought back for 30 days.</p>
         <ul class="feats">
           <li class="feat">Spots files over 100 MB</li>
@@ -250,7 +248,7 @@
           <a class="btn btn-primary" href="#join">Join the test</a>
           <a class="btn btn-line" href="#why">See why it's different</a>
         </div>
-        <p class="fine-note">Free · No account · Android 12 and newer</p>
+        <p class="fine-note">Free · No ads · No account · Android 12 and newer</p>
       </div>
       <div class="fan reveal" aria-hidden="true">
         <img class="l" src="img/shot2.jpg" width="529" height="1078" alt="">
@@ -262,7 +260,7 @@
     <section class="block" id="why">
       <div class="head reveal">
         <p class="eyebrow">Why it's different</p>
-        <h2>Four things you'll <em>notice.</em></h2>
+        <h2>Four things that make it <em>special</em></h2>
       </div>
       <div class="why">
         <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M7 16V9M12 16V4M17 16v-5"/></svg></span><h4>Spots files over 100 MB</h4><p>See the biggest files on your phone first, and clear them in a tap.</p></div>
@@ -287,14 +285,14 @@
           <div class="card"><div class="num">3</div><h4>Install from Google Play</h4><p>Install it like any other app. If Play says it's not found, wait a few minutes after step 2 and try again.</p>
             <a class="btn btn-line" href="https://play.google.com/store/apps/details?id=com.onesectolive.pocketfiles" target="_blank" rel="noopener">Open in Google Play</a></div>
         </div>
-        <p class="fine-note after">On a computer? Do steps 1 and 2 here with the Google account from your phone, then install from the Play Store app on your phone. Ideas or problems: <a class="inline" href="mailto:support@onesectolive.com">support@onesectolive.com</a></p>
+        <p class="fine-note after">On a computer? Do steps 1 and 2 here with the Google account from your phone, then install from the Play Store app on your phone. Ideas or problems? Write to <a class="inline" href="mailto:support@onesectolive.com">support@onesectolive.com</a></p>
       </div>
     </section>
 
     <section class="block" id="features">
       <div class="head reveal">
         <p class="eyebrow">Take a look</p>
-        <h2>Simple to use. <em>Safe to clean.</em></h2>
+        <h2>Simple to use. <em>Safe to clean</em></h2>
       </div>
       <div class="stories">
         <div class="story reveal">
@@ -343,7 +341,7 @@
     <section class="block" id="how">
       <div class="head reveal">
         <p class="eyebrow">How it works</p>
-        <h2>Three steps, <em>that's it.</em></h2>
+        <h2>Three steps, <em>that's it</em></h2>
       </div>
       <div class="steps">
         <div class="card reveal"><div class="num">1</div><h4>Allow access once</h4><p>Android asks once so Pocket Files can show and tidy your files. Nothing leaves your phone.</p></div>
@@ -402,28 +400,27 @@
 
     <section class="block" id="get">
       <div class="reach closing reveal">
-        <p class="eyebrow">Free on Android</p>
-        <h2>Find any file in <em>seconds.</em></h2>
-        <p class="lead">Join the closed test in three taps, and get Pocket Files on Google Play before everyone else.</p>
+        <h2>Try <em>Pocket Files</em></h2>
+        <p class="lead">Free in closed testing on Google Play. Anyone can join.</p>
         <div class="cta"><a class="btn btn-primary" href="#join">Join the test</a></div>
-        <p class="fine-note">Questions or ideas? Email <a class="inline" href="mailto:support@onesectolive.com">support@onesectolive.com</a>. I read every message.</p>
+        <p class="fine-note">Ideas or problems? Write to <a class="inline" href="mailto:support@onesectolive.com">support@onesectolive.com</a></p>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="links">
-      <a href="https://onesectolive.com/Pocket-Files-Privacy-Policy/">Privacy policy</a>
-      <a href="mailto:support@onesectolive.com">Contact</a>
-      <a href="https://onesectolive.com/">All apps</a>
-    </div>
     <div class="socials">
       <a class="social" data-net="YouTube" href="https://www.youtube.com/@onesectolive" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
       <a class="social" data-net="Instagram" href="https://www.instagram.com/onesectolive" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
       <a class="social" data-net="LinkedIn" href="https://www.linkedin.com/in/onesectolive" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a>
     </div>
     <p class="motto">Sometimes slow, but always positive.</p>
-    <p class="fine">© <span id="year">2026</span> <a href="https://onesectolive.com/">Hima Varshan · onesectolive</a></p>
+    <div class="links">
+      <a href="https://onesectolive.com/">All apps</a>
+      <a href="https://onesectolive.com/Pocket-Files-Privacy-Policy/">Privacy policy</a>
+      <a href="mailto:support@onesectolive.com">Contact</a>
+    </div>
+    <p class="fine">© <span id="year">2026</span> Hima Varshan · onesectolive</p>
   </footer>
 
 <script>
