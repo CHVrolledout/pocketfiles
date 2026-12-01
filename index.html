@@ -115,6 +115,15 @@
   .feats.big { margin: 0; gap: 8px; }
   .feats.big .feat { font-size: 15px; padding: 10px 16px; }
 
+  .next { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 40px; }
+  .next li { position: relative; padding: 16px 0 16px 30px; border-top: 1px solid var(--line); }
+  .next li::before { content: ""; position: absolute; left: 2px; top: 23px; width: 12px; height: 12px; border-radius: 50%;
+                     background: var(--soft-2); box-shadow: inset 0 0 0 3.5px var(--blue); }
+  .soon { display: inline-block; margin-left: 8px; vertical-align: 2px; font-style: normal; font-size: 11.5px; font-weight: 600;
+          letter-spacing: .02em; padding: 3px 9px; border-radius: 999px; color: var(--blue); background: var(--soft-2); }
+  .next b { display: block; font-size: 17px; font-weight: 600; letter-spacing: -.01em; }
+  .next span { display: block; color: var(--muted); font-size: 15.5px; line-height: 1.5; margin-top: 2px; }
+
   /* Stories */
   .story { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding: 28px 0; }
   .story + .story { border-top: 1px solid var(--line); }
@@ -201,7 +210,7 @@
     .steps .card:last-child { grid-column: 1 / -1; }
     .story { grid-template-columns: 1fr; gap: 24px; }
     .story:nth-child(even) .pic { order: 0; }
-    .join-steps { grid-template-columns: 1fr; }
+    .join-steps, .next { grid-template-columns: 1fr; }
   }
   @media (max-width: 600px) {
     body { font-size: 16px; }
@@ -225,6 +234,7 @@
     <nav aria-label="Sections">
       <a href="#why">Why it's different</a>
       <a href="#features">Features</a>
+      <a href="#next">What's next</a>
       <a href="#questions">Questions</a>
       <a href="#join" class="nav-hi">Join the test</a>
     </nav>
@@ -236,11 +246,11 @@
         <div class="app-id"><img src="img/icon.png" width="56" height="56" alt=""><div><p class="app-name">Pocket Files</p><p class="eyebrow">File manager · Free on Android</p></div></div>
         <a class="live" href="#join"><span class="dot" aria-hidden="true"></span><span><b>In closed testing</b> on Google Play. Anyone can join.</span></a>
         <h1>Find any file in <em>seconds</em></h1>
-        <p class="lead"><strong>And free up space without fear.</strong> Pocket Files is a simple file manager for Android. Anything you delete can be brought back for 30 days.</p>
+        <p class="lead"><strong>And clear space without losing a memory.</strong> Pocket Files is a simple file manager for Android that finds what's filling your phone and helps you clean it, fast.</p>
         <ul class="feats">
+          <li class="feat">Swipe-to-clean Delete mode</li>
           <li class="feat">Spots files over 100 MB</li>
-          <li class="feat">30-day undo on delete</li>
-          <li class="feat">Built-in photo viewer</li>
+          <li class="feat">Photo, video & PDF viewer</li>
           <li class="feat">No ads, no internet</li>
         </ul>
         <div class="cta">
@@ -264,11 +274,31 @@
         <h2>Four things that make it <em>special</em></h2>
       </div>
       <div class="why">
-        <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M7 16V9M12 16V4M17 16v-5"/></svg></span><h4>Spots files over 100 MB</h4><p>See the biggest files on your phone first, and clear them in a tap.</p></div>
-        <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span><h4>30-day undo on delete</h4><p>Deleted by mistake? Bring it back from Recently deleted for 30 days.</p></div>
-        <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg></span><h4>Built-in photo viewer</h4><p>Photos and videos open right inside the app. Swipe, zoom, play.</p></div>
-        <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9.5 12 2 2 3.5-4"/></svg></span><h4>No ads, no internet</h4><p>No account, no tracking. Nothing leaves your phone, ever.</p></div>
+        <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M12 14V8M9.5 10.5 12 8l2.5 2.5"/></svg></span><h4>Delete mode</h4><p>Go through photos and videos one by one. Swipe up to delete, sideways to keep. It remembers where you stopped.</p></div>
+        <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M7 16V9M12 16V4M17 16v-5"/></svg></span><h4>Finds the big stuff</h4><p>Files over 100 MB, downloads you haven't opened in 90 days, and what's using your space.</p></div>
+        <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg></span><h4>Opens everything</h4><p>Photos, videos and PDFs open right inside the app. Swipe, zoom, play.</p></div>
+        <div class="card reveal"><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9.5 12 2 2 3.5-4"/></svg></span><h4>Stays on your phone</h4><p>No internet, no ads, no account. Deleted files wait 30 days, so nothing is gone by mistake.</p></div>
       </div>
+    </section>
+
+    <section class="block" id="next">
+      <div class="head reveal">
+        <p class="eyebrow">What's next</p>
+        <h2>Being built <em>now</em></h2>
+        <p>Where Pocket Files is going: a phone that stays clean almost by itself. These are planned, not in the app yet.</p>
+      </div>
+      <ul class="next">
+        <li class="reveal"><b>Shrink photos and videos <em class="soon">Coming soon</em></b><span>Less space, looks exactly the same. Originals stay until you say yes.</span></li>
+        <li class="reveal"><b>Shrinks only once <em class="soon">Coming soon</em></b><span>It remembers what's already shrunk, so nothing gets squeezed twice.</span></li>
+        <li class="reveal"><b>Clear screenshots in one tap <em class="soon">Coming soon</em></b><span>"Delete 240 screenshots · 1.1 GB", grouped by age and ready to go.</span></li>
+        <li class="reveal"><b>Auto-clean <em class="soon">Coming soon</em></b><span>Set a rule once, like "screenshots older than 30 days", and it stays tidy.</span></li>
+        <li class="reveal"><b>Duplicates and leftovers <em class="soon">Coming soon</em></b><span>Exact copies, installed APKs, unfinished downloads and empty folders, found for you.</span></li>
+        <li class="reveal"><b>Suggests what to delete <em class="soon">Coming soon</em></b><span>Similar, blurry or dark photos. You decide; it never deletes them on its own.</span></li>
+        <li class="reveal"><b>Share hundreds of photos in batches <em class="soon">Coming soon</em></b><span>It marks what's sent, so you pick up where you stopped.</span></li>
+        <li class="reveal"><b>Document scanner <em class="soon">Coming soon</em></b><span>Scan papers straight into a clean PDF.</span></li>
+        <li class="reveal"><b>Your phone's file manager <em class="soon">Coming soon</em></b><span>Photos and files from WhatsApp, Downloads and other apps open in Pocket Files.</span></li>
+        <li class="reveal"><b>Quick shortcuts <em class="soon">Coming soon</em></b><span>Long-press the icon for Downloads, Screenshots and Search.</span></li>
+      </ul>
     </section>
 
     <section class="block" id="join">
@@ -390,7 +420,7 @@
         </details>
         <details>
           <summary>What's coming next?</summary>
-          <p>Screenshot cleanup, shrinking photos without losing quality, a document scanner, and sharing many files in batches that remember where you stopped.</p>
+          <p>Shrinking photos and videos without losing quality, one-tap screenshot cleanup, auto-clean rules, and sharing in batches. See <a class="inline" href="#next">What's next</a>.</p>
         </details>
         <details>
           <summary>Is it really free?</summary>
